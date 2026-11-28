@@ -22,49 +22,49 @@ const services: Service[] = [
   {
     icon: Globe,
     title: 'Free 1-Page Website Build',
-    outcome: '3 local spots available — £0 build fee',
+    outcome: '3 launch spots only — £0 build fee',
     description:
-      'A clean, fast, mobile-ready website built free of charge to show what I can do. You own the site and domain 100%, with zero monthly fees.',
-    href: '#audit',
-  },
-  {
-    icon: Map,
-    title: 'Google Maps & Local Search',
-    outcome: 'Get found by local customers',
-    description:
-      'Helping your business show up when people in Liverpool and Merseyside search Google for the exact job or service you offer.',
+      'A clean, fast, mobile-ready website built free of charge while I establish my local portfolio. I cover the build time and software costs upfront—once these 3 spots go, this becomes a paid service.',
     href: '#audit',
   },
   {
     icon: Store,
     title: 'Google Business Profile Setup',
-    outcome: 'Look sharp on Google Maps',
+    outcome: 'Goes hand-in-hand with your website',
     description:
-      'Getting your Google profile properly set up with the right categories, photos, and local details so people trust you before they even ring.',
+      'Setting up and sharpening your Google Maps profile with the right categories, photos, and local details so your website and Google listing back each other up.',
+    href: '#audit',
+  },
+  {
+    icon: Star,
+    title: '5-Star Review Management',
+    outcome: 'Turn happy clients into local rankings',
+    description:
+      'The natural next step after your site and Google profile go live—automated review requests and replies that build steady 5-star proof and push you higher on Google Maps.',
+    href: '#audit',
+  },
+  {
+    icon: Bot,
+    title: '24/7 AI Receptionist & Missed-Call Reply',
+    outcome: 'Never lose a booking while you are busy',
+    description:
+      'An AI receptionist and instant text-back system that answers calls, handles common questions, and captures bookings 24/7 while you are with a client or on a job.',
+    href: '#ai-automation',
+  },
+  {
+    icon: Map,
+    title: 'Local Search & Google Maps Growth',
+    outcome: 'Get found by nearby customers',
+    description:
+      'Joined-up local SEO connecting your website, Google profile, and reviews so people across Liverpool and Merseyside find you first when they are ready to book.',
     href: '#audit',
   },
   {
     icon: Target,
     title: 'Local Google & Facebook Ads',
-    outcome: 'Steady enquiries, no wasted money',
+    outcome: 'Steady enquiries, no wasted spend',
     description:
-      'Simple, targeted local ads aimed at bringing in real phone calls and quote requests—not paying for clicks from people miles away.',
-    href: '#audit',
-  },
-  {
-    icon: Bot,
-    title: '24/7 Missed-Call & Lead Reply',
-    outcome: "Never lose a job while you're busy",
-    description:
-      "Automatic text-back and chat replies that answer enquiries the second you miss a call, so customers don't ring the next number on Google.",
-    href: '#ai-automation',
-  },
-  {
-    icon: Star,
-    title: 'Automatic 5-Star Google Reviews',
-    outcome: 'Build trust on autopilot',
-    description:
-      'An easy text or WhatsApp message sent after a job is done so happy customers leave you a 5-star review without you having to chase them.',
+      'Simple, targeted local campaigns aimed at bringing in real phone calls, appointments, and quote requests—not paying for clicks from miles outside your patch.',
     href: '#audit',
   },
 ];
@@ -75,14 +75,15 @@ export default function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mx-auto text-center">
           <span className="text-sm font-semibold uppercase tracking-widest text-teal-600">
-            How I Can Help
+            Joined-Up Local Growth
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
-            Start with a free website. Add Google growth only if you want it.
+            Start with a free website. Grow step-by-step when you&apos;re ready.
           </h2>
           <p className="mt-4 text-lg text-slate-600">
-            No complicated packages or agency buzzwords. Just practical tools to help Liverpool
-            businesses look the part online and keep steady enquiries coming in.
+            I&apos;m not just a &ldquo;web guy&rdquo; or a &ldquo;social media guy&rdquo; selling
+            random add-ons. Every piece works hand-in-hand—from your website and Google profile to
+            review management and a 24/7 AI receptionist.
           </p>
         </div>
 
@@ -100,10 +101,10 @@ export default function Services() {
               <p className="mt-1 text-sm font-medium text-teal-600">{service.outcome}</p>
               <p className="mt-3 text-sm leading-relaxed text-slate-600">{service.description}</p>
               <span className="mt-auto pt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-slate-900 transition-colors group-hover:text-teal-600">
-                {service.title.includes('Missed-Call')
+                {service.title.includes('AI Receptionist')
                   ? 'See how it works'
                   : service.title.includes('Free')
-                    ? 'Claim a free spot'
+                    ? 'Claim 1 of 3 spots'
                     : 'Ask about this'}
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </span>
@@ -113,7 +114,7 @@ export default function Services() {
 
         <div className="mt-14 text-center">
           <p className="text-slate-600">
-            Not sure what you need?{' '}
+            Not sure what makes sense for your business?{' '}
             <a
               href="tel:07572494942"
               className="inline-flex items-center gap-1.5 font-semibold text-teal-600 hover:text-teal-700"

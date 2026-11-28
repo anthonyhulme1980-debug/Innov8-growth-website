@@ -5,22 +5,22 @@ const faqs = [
   {
     question: 'Why are you building 3 websites for free—what is the catch?',
     answer:
-      'There is no catch. I am building 3 clean, 1-page websites free of charge to build up my local Merseyside portfolio and prove the quality of my work upfront. All I ask is that if you are happy with the finished site, you leave me a genuine Google review and give me first shout if you ever want help getting found on Google.',
+      'There is no catch, and I am not pretending I do this out of charity. Building these sites costs me real time plus paid software and AI tools I fund myself to run Innov8 Growth properly. I am taking that upfront hit on 3 local businesses so I have real Merseyside results to point to—after these 3 spots are filled, website builds become a paid service. All I hope for in return, if you are genuinely pleased with the site, is a quick review or word-of-mouth mention.',
   },
   {
     question: 'Do I have to pay anything at all for the free website?',
     answer:
-      'You pay me £0 to build and launch the site. The only cost on your side is registering your own domain name (like yourbusiness.co.uk), which costs around £10 a year directly with a domain provider. That way the website and domain belong 100% to you from day one—no monthly hosting fees or lock-ins.',
+      'You pay me £0 for the build. The only cost on your end is registering your own domain name (like yourbusiness.co.uk), which is around £10 a year directly with a domain provider so you own it outright from day one—no hidden fees and no lock-in contracts.',
+  },
+  {
+    question: 'How do your other services fit together after the website?',
+    answer:
+      'Everything works hand-in-hand rather than as disconnected gimmicks. Once your website is live, the natural next steps are optimising your Google Business Profile, setting up automated 5-star review management to lift your local Maps ranking, and adding a 24/7 AI receptionist so missed calls turn into booked jobs.',
   },
   {
     question: 'What do you need from me to get started, and how fast is it?',
     answer:
-      'Just your business name, a few details about what you do and the areas of Liverpool or Merseyside you cover, your contact details, and any photos of your work or premises. Once you send those over, I can usually have your site built and live within a few days.',
-  },
-  {
-    question: 'What happens if I want help getting found on Google later on?',
-    answer:
-      'Once your site is live, there is zero pressure to buy anything else. If you decide you want help ranking higher on Google Maps, setting up local ads, or adding automatic missed-call text replies, we can chat through simple month-to-month options with no long-term contracts.',
+      'Just your business name, what you offer, the areas of Liverpool or Merseyside you cover, your contact details, and a few photos of your work, salon, studio, or team. Once you send those over, I can normally have your site built and live within a few days.',
   },
 ];
 

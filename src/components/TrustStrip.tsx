@@ -5,25 +5,25 @@ const reasons = [
     icon: MessageSquare,
     title: 'Plain-English reporting',
     description:
-      'No confusing jargon or vanity metrics. You always know exactly what we did and what it earned you.',
+      'No confusing jargon or vanity metrics. You always know exactly what I did and what it earned you.',
   },
   {
     icon: Briefcase,
-    title: 'Built for busy trade & local business owners',
+    title: 'Built for busy local business owners',
     description:
-      'We were a trade business ourselves. We know your time is money, so nothing lands on your desk that needs a meeting to explain.',
+      'I have run a hands-on local business myself. I know your time is money, so nothing lands on your desk that needs a meeting to explain.',
   },
   {
     icon: Zap,
     title: 'Fast turnaround',
     description:
-      'Websites launched in weeks, not months. Campaigns live fast, and enquiries start flowing sooner.',
+      'Websites launched in days, not months. Joined-up Google and AI tools go live fast so enquiries start flowing sooner.',
   },
   {
     icon: FileText,
     title: 'No long-term lock-in contracts',
     description:
-      'We earn your business every month. If we are not delivering, you are free to walk away—no strings.',
+      'I earn your business every month. If I am not delivering, you are free to walk away—no strings.',
   },
 ];
 
@@ -39,8 +39,9 @@ export default function TrustStrip() {
             Marketing run by someone who has run a business
           </h2>
           <p className="mt-4 text-lg text-slate-600">
-            No aggressive sales pitches. No confusing jargon. Just practical digital growth from
-            someone who has been on your side of the fence.
+            No aggressive sales pitches, and not just another &ldquo;web guy&rdquo; or &ldquo;social
+            media guy.&rdquo; Just practical, joined-up growth from someone who has been on your
+            side of the fence.
           </p>
         </div>
 

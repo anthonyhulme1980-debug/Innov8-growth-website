@@ -1,23 +1,23 @@
-import { PhoneMissed, MessageSquare, CalendarCheck, ArrowRight } from 'lucide-react';
+import { PhoneMissed, Bot, CalendarCheck, ArrowRight } from 'lucide-react';
 
 const steps = [
   {
     icon: PhoneMissed,
-    title: '1. You miss a call while on the job',
+    title: '1. A call comes in while your hands are full',
     description:
-      'When your hands are full, with a client, or driving, a missed call normally means that customer rings the next number on Google.',
+      'Whether you are with a client in the chair, mid-session, driving, or on a job, missed calls normally ring the next business on Google.',
   },
   {
-    icon: MessageSquare,
-    title: '2. Instant text reply goes out in seconds',
+    icon: Bot,
+    title: '2. Your AI Receptionist & instant reply step in',
     description:
-      'Before they can move on, an automatic message lets them know you got their call and asks what they need help with.',
+      'Trained on your prices, services, and hours, your AI receptionist or instant text-back greets them right away, answers common questions, and captures what they need.',
   },
   {
     icon: CalendarCheck,
-    title: '3. Details land straight on your phone',
+    title: '3. Bookings & details land straight on your phone',
     description:
-      'Their name, number, and job details are captured for you so you can ring them back when you have a free minute.',
+      'You get their name, number, and enquiry—or a confirmed appointment slot—ready for when you finish up.',
   },
 ];
 
@@ -27,15 +27,14 @@ export default function AiAutomation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mx-auto text-center">
           <span className="text-sm font-semibold uppercase tracking-widest text-teal-400">
-            Optional Add-On
+            Natural Next Step
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-white">
-            Stop losing jobs when you can&apos;t get to the phone
+            24/7 AI Receptionist &amp; missed-call capture
           </h2>
           <p className="mt-4 text-lg text-slate-300">
-            Once your website is bringing enquiries in, I can also set up simple missed-call text
-            replies so potential customers don&apos;t slip through the cracks while you&apos;re
-            grafting.
+            Once your website, Google profile, and reviews start bringing enquiries in, I can plug
+            in an AI receptionist and instant text-back so busy hours never cost you new customers.
           </p>
         </div>
 
@@ -59,7 +58,7 @@ export default function AiAutomation() {
             href="#audit"
             className="group inline-flex items-center justify-center gap-2 rounded-lg bg-teal-500 px-7 py-4 text-base font-semibold text-white shadow-lg shadow-teal-500/30 transition-all hover:bg-teal-600 hover:-translate-y-0.5"
           >
-            Start With a Free Website First
+            Start With 1 of 3 Free Websites First
             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
           </a>
         </div>
