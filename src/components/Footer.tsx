@@ -106,8 +106,26 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+<div className="mt-12 border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-slate-500">
+            &copy; {new Date().getFullYear()} Innov8 Growth. All rights reserved.
+          </p>
+          <p className="text-xs text-slate-500">
+            Built by{' '}
+            <a
+              href="https://www.innov8growth.co.uk"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-teal-400"
+            >
+              Innov8 Growth
+            </a>{' '}
+            · Liverpool &amp; Merseyside
+          </p>
+        </div>
+      </div>
+    </footer>
+  );          <p className="text-xs text-slate-500">
             &copy; {new Date().getFullYear()} Innov8 Growth. All rights reserved.
           </p>
           <p className="text-xs text-slate-500">
