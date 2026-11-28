@@ -125,14 +125,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-  );          <p className="text-xs text-slate-500">
-            &copy; {new Date().getFullYear()} Innov8 Growth. All rights reserved.
-          </p>
-          <p className="text-xs text-slate-500">
-            Websites &amp; Local Google Growth — Liverpool &amp; Merseyside
-          </p>
-        </div>
-      </div>
-    </footer>
   );
 }
