@@ -1,4 +1,4 @@
-import { Globe, Sparkles, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Globe, Sparkles, CheckCircle2, ArrowRight, ExternalLink } from 'lucide-react';
 
 type BuildCard = {
   status: 'Completed' | 'Open Spot';
@@ -6,32 +6,38 @@ type BuildCard = {
   title: string;
   summary: string;
   highlights: string[];
+  image?: string;
+  liveUrl?: string;
 };
 
 const builds: BuildCard[] = [
   {
     status: 'Completed',
     tag: 'Build #1 · Completed',
-    title: 'Local Service & Booking Showcase',
+    title: 'The Nail Nook Prescot',
     summary:
-      'Mobile-first single-page site designed to turn local searches into direct calls and enquiries fast.',
+      'Luxury nail studio website in Prescot featuring BIAB & extension treatments, service price list, gallery, and direct booking.',
     highlights: [
-      'Click-to-call & enquiry form setup',
-      'Clean mobile layout & fast load speed',
+      'Direct appointment booking & service menu',
+      'Local Prescot & Liverpool search focus',
       '100% client-owned domain & build',
     ],
+    image: '/build-1.jpg (The Nail Nook).png',
+    liveUrl: 'https://www.thenailnookprescot.co.uk/',
   },
   {
     status: 'Completed',
     tag: 'Build #2 · Completed',
-    title: 'Merseyside Business Presence Build',
+    title: 'Laura Aura Art',
     summary:
-      'Structured to pair smoothly with a Google Business Profile so local customers see clear services and trust signals.',
+      'Bespoke dark-mode online gallery showcasing cosmic, psychedelic & UV-reactive canvas art with commission enquiries.',
     highlights: [
-      'Clear service breakdown & local areas',
-      'Built for Google Maps & search alignment',
-      'Zero long-term lock-in contracts',
+      'High-impact visual gallery & artwork showcase',
+      'Direct commission & enquiry call-to-action',
+      'Fast, mobile-responsive layout',
     ],
+    image: '/build-2.jpg (Laura Aura Art).png',
+    liveUrl: 'https://laura-aura-art.vercel.app/',
   },
   {
     status: 'Open Spot',
@@ -101,6 +107,21 @@ export default function Portfolio() {
                     </span>
                   </div>
 
+                  {item.image && (
+                    <a
+                      href={item.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 block overflow-hidden rounded-lg border border-slate-200 group"
+                    >
+                      <img
+                        src={item.image}
+                        alt={item.title}
+                        className="h-44 w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </a>
+                  )}
+
                   <h3 className="mt-4 text-lg font-bold text-slate-900">{item.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate-600">{item.summary}</p>
                 </div>
@@ -114,7 +135,18 @@ export default function Portfolio() {
                   ))}
                 </ul>
 
-                <div className="mt-auto pt-6">
+                <div className="mt-auto pt-6 space-y-2.5">
+                  {item.liveUrl && (
+                    <a
+                      href={item.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-slate-900 px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-slate-800"
+                    >
+                      View Live Website
+                      <ExternalLink className="h-4 w-4" />
+                    </a>
+                  )}
                   <a
                     href="#audit"
                     className={`inline-flex w-full items-center justify-center gap-1.5 rounded-lg px-4 py-3 text-sm font-semibold transition-colors ${
