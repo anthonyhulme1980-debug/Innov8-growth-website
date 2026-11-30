@@ -20,7 +20,7 @@ const faqs = [
   {
     question: 'What do you need from me to get started, and how fast is it?',
     answer:
-      'Just your business name, what you offer, the areas of Liverpool or Merseyside you cover, your contact details, and a few photos of your work, salon, studio, or team. Once you send those over, I can normally have your site built and live within a few days.',
+      'Just your business name, what you offer, the areas of Liverpool or Merseyside you cover, your contact details, and a few photos of your work, salon, studio, or team. Once you send those over, I can normally have your site built and live within 7 to 14 days.',
   },
 ];
 
