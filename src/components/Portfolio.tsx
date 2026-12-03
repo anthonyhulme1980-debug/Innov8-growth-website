@@ -40,11 +40,25 @@ const builds: BuildCard[] = [
     liveUrl: 'https://laura-aura-art.vercel.app/',
   },
   {
-    status: 'Open Spot',
-    tag: 'Spot #3 of 5 · £0 Build Fee',
-    title: 'Available for Salon, Studio, Gym or Local Pro',
+    status: 'Completed',
+    tag: 'Build #3 · Completed',
+    title: 'A. Smith Joinery',
     summary:
-      'One of 3 remaining portfolio spots while I round out a 5-site showcase and fund platform/AI costs upfront.',
+      'Bespoke website for an independent Crosby joiner & carpenter showcasing fitted kitchens, doors, flooring, and local Merseyside projects.',
+    highlights: [
+      'Project gallery & click-to-call quote flow',
+      'Crosby, North Liverpool & Merseyside local focus',
+      'Built to convert local trade enquiries into jobs',
+    ],
+    image: '/adam-smith-joinery.png',
+    liveUrl: 'https://nexus-alpha-ten-83.vercel.app/',
+  },
+  {
+    status: 'Open Spot',
+    tag: 'Spot #4 of 5 · £0 Build Fee',
+    title: 'Available for Salon, Studio, Trade or Local Pro',
+    summary:
+      'One of 2 remaining portfolio spots while I round out a 5-site showcase and fund platform/AI costs upfront.',
     highlights: [
       'Tailored layout for your business',
       'Ready for review & AI add-ons later',
@@ -62,7 +76,7 @@ export default function Portfolio() {
             Portfolio &amp; Open Spots
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
-            2 builds done. 3 portfolio spots left.
+            3 builds done. 2 portfolio spots left.
           </h2>
           <p className="mt-4 text-lg text-slate-600">
             I&apos;m building a focused 5-site Merseyside portfolio before moving website builds to
@@ -71,7 +85,7 @@ export default function Portfolio() {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-7 md:grid-cols-3">
+        <div className="mt-14 grid gap-7 md:grid-cols-2 lg:grid-cols-4">
           {builds.map((item) => {
             const isOpen = item.status === 'Open Spot';
             return (
